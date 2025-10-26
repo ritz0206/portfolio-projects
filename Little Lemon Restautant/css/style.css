@@ -1,0 +1,345 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px; 
+    border-bottom: 3px solid white; 
+    background-color: #edefee;
+}
+
+.logo {
+    width: 175px; /* increased logo size */
+    height: auto;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    position: relative; /* needed for pseudo-element */
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    font-size: 1.2rem;
+    padding: 5px 10px;
+}
+
+nav a.active {
+    color: black;
+}
+
+/* Add green rounded rectangle below the active link */
+nav a.active::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: -5px; /* distance below the text */
+    transform: translateX(-50%);
+    width: 100%;
+    height: 8px; /* thickness of the rectangle */
+    background-color: #4CAF50; /* green color */
+    border-radius: 4px; /* rounded corners */
+}
+nav a:hover {
+    color: #ff9900;
+}
+
+/* Banner */
+.banner {
+    padding: 0.005%;
+    height: 90vh;
+    background-color: #495e57;
+}
+
+.cookingImg {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    margin: 30px;
+    background-color: #edefee;
+    height: 80vh;
+    overflow: hidden;
+}
+
+.banner-text {
+    position: absolute;
+    top: 50%; 
+    width: 50%;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    font-weight: bold;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 0.5em 1em;
+    border-radius: 5px;
+    font-size: 1vw;
+    font-style: italic;
+}
+
+.banner a {
+    position: relative;
+    display: inline-block;
+}
+
+.ourMenu {
+    text-align: center;
+    position: relative;
+    padding: 0.2%;
+}
+
+.ourMenu h2 {
+    color: #f4ce14;
+    font-weight: bold;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+    display: inline-block;
+    position: relative;
+}
+
+.ourMenu h2::after {
+    content: '';
+    display: block;
+    width: 60%;
+    height: 4px;
+    background-color: #f4ce14;
+    margin: 0 auto 0 auto;
+    border-radius: 2px;
+}
+
+/* Features Section */
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 10px 20px 40px 20px;
+    text-align: center;
+}
+
+.feature{
+    background-color: #edefee;
+    padding: 4vh 4vh 2vh 4vh;
+    border-radius: 8px;
+}
+
+.features img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    background-color: #edefee;
+}
+
+.features h3 {
+    margin: 10px 0;
+    color: black;
+}
+
+.features p {
+    margin: 10px 0 20px 0;
+}
+
+.foodItems {
+    display: flex;
+    justify-content: space-between; /* title left, price right */
+    align-items: center;
+    padding: 10px 15px;
+    background-color: #f7f7f7;
+    border-radius: 8px;
+    margin: 10px 0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.foodItems h3 {
+    margin: 0;
+    font-size: 1rem;
+    color: #333;
+}
+
+.foodItems h3:last-child {
+    color: #ff9900; /* price color */
+}
+.curved-button {
+    background-color: #495e57; /* initial button color */
+    color: white;               /* text color */
+    padding: 7px 30px;        /* vertical and horizontal padding */
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;              /* remove default border */
+    border-radius: 25px;       /* curved edges */
+    cursor: pointer;
+    transition: all 0.3s ease; /* smooth hover transition */
+    text-align: center;
+    display: inline-block;
+    text-decoration: none;
+    margin: 2%;
+}
+
+.curved-button:hover {
+    background-color: #f4ce14; /* change color on hover */
+    color: #fff;               /* optional: text color change */
+}
+
+/* About Section */
+.about-section {
+    padding: 20px;
+}
+
+/* Contact Form */
+.contact-form {
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    background-color: #edefee;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    margin-bottom: 15px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.contact-form button {
+    padding: 10px;
+    background-color: #495e57;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 4px;
+    width: 200px;
+    align-self: center;
+    font-size: medium;
+}
+
+.contact-form button:hover {
+    background-color: #f4ce14;
+}
+
+
+/* Find Us Section */
+.contactUs {
+    background-color: #edefee; 
+    padding: 40px 0;
+    text-align: center;
+}
+
+.contactUs h2 {
+    color: #f4ce14;
+    font-weight: bold;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+    margin-bottom: 40px;
+    display: inline-block;
+    position: relative;
+}
+
+/* Decorative underline */
+.contactUs h2::after {
+    content: '';
+    display: block;
+    width: 60%;
+    height: 4px;
+    background-color: #f4ce14;
+    margin: 0px auto 0 auto;
+    border-radius: 2px;
+}
+
+/* 3-column layout */
+.FindUs {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    gap: 20px;
+    width: 90%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.FindUs img {
+    width: 25%;
+    height: auto;
+    border-radius: 8px;
+    align-content: center;
+}
+
+.ContactInfo,
+.SocialMediaLinks {
+    list-style: none;
+    padding: 0;
+}
+
+.ContactInfo li,
+.SocialMediaLinks li {
+    margin: 8px 0;
+}
+
+.ContactInfo a,
+.SocialMediaLinks a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.ContactInfo a:hover,
+.SocialMediaLinks a:hover {
+    color: #f4ce14; /* subtle hover accent */
+}
+
+/* Make it responsive for smaller screens */
+@media (max-width: 768px) {
+    .FindUs {
+        grid-template-columns: 1fr; /* stack vertically */
+        gap: 30px;
+    }
+}
+
+/* Footer */
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f7f7f7;
+    padding: 10px 20px;
+}
+
+.footer-logo {
+    width: 100px;
+}
+
+.footer-center {
+    flex: 1;
+    text-align: center;
+}
