@@ -12,3 +12,8 @@ Home Page (index.html) - Features the restaurant's story, featured menu items, a
 Menu Page (menu.html) - Displays the restaurant's seasonal offerings and signature dishes
 About Us Page (about.html) - Tells the founders' story and restaurant philosophy
 Contact Page (contact.html) - Provides a contact form and restaurant details
+
+Frontend Technologies
+HTML5 - Semantic markup with proper document structure and accessibility features
+CSS3 - Custom styling with responsive design, flexbox layouts, and modern CSS features
+JavaScript (ES6+) - Client-side interactivity and form handling
